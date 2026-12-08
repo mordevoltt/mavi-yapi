@@ -26,9 +26,17 @@ SECRET_KEY = os.environ.get('SECRET_KEY', 'django-insecure-j66bllu4d)mcuts*#nr^t
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = os.environ.get('DEBUG', 'True') == 'True'
 
-ALLOWED_HOSTS = ['*']
+ALLOWED_HOSTS = [
+    'maviyapikocaeli.com.tr',
+    'www.maviyapikocaeli.com.tr',
+    '.onrender.com',
+    '127.0.0.1',
+    'localhost',
+]
 
 CSRF_TRUSTED_ORIGINS = [
+    'https://maviyapikocaeli.com.tr',
+    'https://www.maviyapikocaeli.com.tr',
     'https://*.onrender.com',
     'https://*.railway.app',
     'https://*.pythonanywhere.com',

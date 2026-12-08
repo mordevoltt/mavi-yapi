@@ -50,5 +50,3 @@ Klasördeki `run_server.bat` dosyasına çift tıklayarak veya PowerShell ile:
 ```
 - **Site:** [http://127.0.0.1:8000/](http://127.0.0.1:8000/)
 - **Yönetim Paneli:** [http://127.0.0.1:8000/admin/](http://127.0.0.1:8000/admin/)
-  - **Kullanıcı:** `admin`
-  - **Şifre:** `admin123`

@@ -118,7 +118,6 @@
                                 <option value="dis_cephe">🏢 Dış Cephe Mantolama & Kaplama</option>
                                 <option value="fayans_seramik">📐 Fayans, Seramik & Granit Döşeme</option>
                                 <option value="duvar">🧱 Duvar Örme & Doğal Taş İşçiliği</option>
-                                <option value="cati_izolasyon">🛡️ Çatı Tamiratı & İzolasyon</option>
                                 <option value="diger">⚙️ Diğer Özel İnşaat / Onarım İşi</option>
                             </select>
                         </div>
@@ -462,7 +461,7 @@
             </div>
 
             <!-- Sağ: Hızlı Keşif Formu -->
-            <div class="lg:col-span-5 bg-white text-slate-900 p-6 sm:p-7 md:p-8 rounded-3xl shadow-2xl">
+            <div class="lg:col-span-5 bg-white text-slate-900 p-6 sm:p-7 md:p-8 rounded-3xl shadow-2xl relative">
                 <h3 class="text-lg font-bold mb-1 text-slate-900">Kocaeli Keşif Formu</h3>
                 <p class="text-xs text-slate-500 mb-4">Bilgilerinizi bırakın, ustamız en kısa sürede arasın.</p>
                 
@@ -483,11 +482,12 @@
                     <div>
                         <select name="service_type" required class="w-full px-3.5 py-2.5 sm:py-3 rounded-xl border border-slate-200 text-sm outline-none bg-white">
                             <option value="komple_tadilat">Anahtar Teslim İnşaat & Komple Tadilat</option>
-                            <option value="alci_alcipan">Alçı & Alçıpan İşleri</option>
-                            <option value="boya">İç & Dış Boya Badana</option>
-                            <option value="dis_cephe">Dış Cephe Mantolama</option>
-                            <option value="fayans_seramik">Fayans / Seramik Döşeme</option>
-                            <option value="duvar">Duvar & Taş Ustalığı</option>
+                            <option value="alci_alcipan">Alçı & Alçıpan Asma Tavan İşleri</option>
+                            <option value="boya">İç & Dış Cephe Boya Badana</option>
+                            <option value="dis_cephe">Dış Cephe Mantolama & Kaplama</option>
+                            <option value="fayans_seramik">Fayans, Seramik & Granit Döşeme</option>
+                            <option value="duvar">Duvar Örme & Doğal Taş İşçiliği</option>
+                            <option value="diger">Diğer Özel İnşaat / Onarım İşi</option>
                         </select>
                     </div>
                     <div>
@@ -498,6 +498,23 @@
                         <i class="fa-solid fa-paper-plane mr-2"></i> Gönder & WhatsApp'a Aktar
                     </button>
                 </form>
+
+                <!-- Alt Form Başarı Bildirimi -->
+                <div id="bottomFormSuccessAlert" class="hidden absolute inset-0 bg-white/95 backdrop-blur-sm rounded-3xl p-6 flex flex-col items-center justify-center text-center space-y-4">
+                    <div class="w-14 h-14 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center text-2xl">
+                        <i class="fa-solid fa-check"></i>
+                    </div>
+                    <h4 class="text-lg font-bold text-slate-900">Talebiniz Alındı!</h4>
+                    <p class="text-xs text-slate-600 max-w-xs leading-relaxed">
+                        Bilgileriniz Mavi Yapı sistemine kaydedildi ve ustanın WhatsApp sohbeti açıldı.
+                    </p>
+                    <a id="bottomManualWaLink" href="https://wa.me/905416354113" target="_blank" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-3 px-5 rounded-xl text-xs sm:text-sm flex items-center shadow-lg active:scale-95 transition">
+                        <i class="fa-brands fa-whatsapp text-base mr-2"></i> WhatsApp'ı Hemen Aç
+                    </a>
+                    <button type="button" onclick="document.getElementById('bottomFormSuccessAlert').classList.add('hidden')" class="text-xs text-slate-400 hover:text-slate-600 pt-1">
+                        Yeni Form Doldur
+                    </button>
+                </div>
             </div>
 
         </div>
@@ -508,7 +525,7 @@
 
 {% block extra_js %}
 <script>
-    function setupFormSubmit(formId) {
+    function setupFormSubmit(formId, alertId, waLinkId) {
         const form = document.getElementById(formId);
         if (!form) return;
 
@@ -544,9 +561,9 @@
                         window.open(data.whatsapp_url, '_blank');
                     }
 
-                    const successAlert = document.getElementById('formSuccessAlert');
+                    const successAlert = document.getElementById(alertId);
                     if (successAlert) {
-                        const manualLink = document.getElementById('manualWaLink');
+                        const manualLink = document.getElementById(waLinkId);
                         if (manualLink) manualLink.href = data.whatsapp_url;
                         successAlert.classList.remove('hidden');
                     } else {
@@ -558,12 +575,14 @@
                 }
             })
             .catch(err => {
+                submitBtn.innerHTML = originalText;
+                submitBtn.disabled = false;
                 form.submit();
             });
         });
     }
 
-    setupFormSubmit('heroQuoteForm');
-    setupFormSubmit('bottomQuoteForm');
+    setupFormSubmit('heroQuoteForm', 'formSuccessAlert', 'manualWaLink');
+    setupFormSubmit('bottomQuoteForm', 'bottomFormSuccessAlert', 'bottomManualWaLink');
 </script>
 {% endblock %}

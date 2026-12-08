@@ -53,3 +53,22 @@ class CoreSiteTests(TestCase):
         self.assertEqual(response.status_code, 302)
         self.assertIn("whatsapp", response.url.lower())
         self.assertTrue(QuoteRequest.objects.filter(name='Ali Usta Test').exists())
+
+    def test_quote_form_alci_and_boya_ajax(self):
+        for service_type in ('alci_alcipan', 'boya'):
+            data = {
+                'name': f'Test {service_type}',
+                'phone': '05551234567',
+                'district': 'İzmit',
+                'service_type': service_type,
+                'message': 'Keşif istiyorum.',
+                'ajax': '1',
+            }
+            response = self.client.post(
+                reverse('core:home'),
+                data,
+                HTTP_X_REQUESTED_WITH='XMLHttpRequest',
+            )
+            self.assertEqual(response.status_code, 200)
+            self.assertEqual(response.json()['status'], 'success')
+            self.assertTrue(QuoteRequest.objects.filter(name=f'Test {service_type}', service_type=service_type).exists())

@@ -141,11 +141,13 @@ class Testimonial(models.Model):
 
 class QuoteRequest(models.Model):
     SERVICE_CHOICES = [
-        ('duvar', 'Duvar İşçiliği (Tuğla, Gazbeton, Taş Duvar)'),
-        ('komple_tadilat', 'Komple Anahtar Teslim Tadilat'),
-        ('ic_tasarim', 'İç Mekan Tasarım, Alçıpan & Boya'),
+        ('komple_tadilat', 'Anahtar Teslim İnşaat & Komple Tadilat'),
+        ('alci_alcipan', 'Alçı & Alçıpan Asma Tavan İşleri'),
+        ('boya', 'İç & Dış Cephe Boya Badana'),
         ('dis_cephe', 'Dış Cephe Mantolama & Kaplama'),
         ('fayans_seramik', 'Fayans, Seramik & Granit Döşeme'),
+        ('duvar', 'Duvar Örme & Doğal Taş İşçiliği'),
+        ('ic_tasarim', 'İç Mekan Tasarım, Alçıpan & Boya'),
         ('cati_izolasyon', 'Çatı Tamiri & Su/Isı İzolasyonu'),
         ('diger', 'Diğer Özel İnşaat / Onarım İşi'),
     ]
