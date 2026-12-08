@@ -1,0 +1,548 @@
+[
+{
+  "model": "core.sitesetting",
+  "pk": 1,
+  "fields": {
+    "title": "Mavi Yapı | Kocaeli İnşaat, Tadilat & Mimari Dekorasyon",
+    "slogan": "Kocaeli ve Çevresinde Kaliteli İşçilik, Güvenli Yapılar",
+    "phone": "0541 635 41 13",
+    "whatsapp": "905416354113",
+    "email": "iletisim@maviyapi.com",
+    "address": "Kocaeli (İzmit, Gebze, Kartepe, Başiskele, Körfez ve tüm Kocaeli geneli ücretsiz keşif)",
+    "working_hours": "Pazartesi - Cumartesi: 08:00 - 19:30 (Pazar Acil Keşif Hattı Açık)",
+    "years_experience": 18,
+    "completed_projects": 460,
+    "satisfied_clients": 430,
+    "master_craftsmen": 15,
+    "about_text": "Mavi Yapı olarak Kocaeli ve çevre ilçelerinde 18 yılı aşkın saha tecrübemiz ve uzman ustalarımızla; anahtar teslim inşaat, alçı-boya, dış cephe mantolama, seramik-fayans ve taş-duvar işçiliğinde profesyonel çözümler sunuyoruz."
+  }
+},
+{
+  "model": "core.service",
+  "pk": 1,
+  "fields": {
+    "title": "Duvar İşçiliği & Taş Duvar",
+    "slug": "duvar-isciligi-tas-duvar",
+    "icon": "fa-cubes",
+    "short_description": "Tuğla, gazbeton (ytong), bims örme, bahçe istinat ve dekoratif doğal taş duvar ustalığı.",
+    "description": "Her türlü kaba inşaat ve çevre düzenlemesi için milimetrik teraziyle tuğla örme, gazbeton (ytong) bölme duvar yapımı, villa çevre istinat duvarı ve dekoratif doğal taş kaplama hizmeti veriyoruz. Sağlam temel, doğru harç karışımı ve kusursuz gönye garantisi.",
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1590381105924-c72589b9ef3f?auto=format&fit=crop&w=1000&q=80",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 2,
+  "fields": {
+    "title": "Anahtar Teslim Komple Tadilat",
+    "slug": "anahtar-teslim-komple-tadilat",
+    "icon": "fa-home",
+    "short_description": "Daire, villa ve iş yerlerinizin kırımından son temizliğine kadar komple baştan aşağı yenilenmesi.",
+    "description": "Eski yapılarınızı modern, ferah ve kullanışlı yaşam alanlarına dönüştürüyoruz. Yıkım-kırım, moloz atımı, su-elektrik tesisatı, şap, sıva, zemin kaplama, boya ve kapı-dolap montajına kadar tüm süreci tek elden ve sözleşmeli olarak yürütüyoruz.",
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 3,
+  "fields": {
+    "title": "İç Mekan Tasarım, Alçı & Boya",
+    "slug": "ic-mekan-tasarim-alci-boya",
+    "icon": "fa-paint-roller",
+    "short_description": "Asma tavan, gizli LED ışık bandı, pürüzsüz saten alçı ve 1. sınıf dekoratif boya işçiliği.",
+    "description": "İç mekanlarınıza estetik katan modern tavan sistemleri, alçıpan TV üniteleri, niş uygulamaları, saten alçı çekimi ve İtalyan efekt boya uygulamaları. Tozsuz zımparalama ve kaliteli boya markalarıyla pürüzsüz yüzeyler oluşturuyoruz.",
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1000&q=80",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 4,
+  "fields": {
+    "title": "Dış Cephe Mantolama & Yalıtım",
+    "slug": "dis-cephe-mantolama-yalitim",
+    "icon": "fa-shield-halved",
+    "short_description": "Enerji tasarrufu sağlayan ısı yalıtımı, dekoratif sıva ve modern bina cephe giydirme.",
+    "description": "Binanızı yazın serin, kışın sıcak tutan ve yakıt faturalarınızı %50'ye varan oranda düşüren TSE belgeli mantolama çözümleri. Fileli sıva, dekoratif mineral kaplama, dış cephe boyası ve kompozit panel montajı.",
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1000&q=80",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 5,
+  "fields": {
+    "title": "Fayans, Seramik & Granit İşçiliği",
+    "slug": "fayans-seramik-granit-isciligi",
+    "icon": "fa-border-all",
+    "short_description": "Lazer terazi ile banyo, mutfak, teras ve zeminler için kusursuz seramik ve granit döşeme.",
+    "description": "Büyük ebat porselen seramikler, mutfak tezgah arası mozaik, 60x120 ve 120x240 granit döşeme, banyo su yalıtım izolasyonu ve sıfır hata derz işçiliği. Eğim ve su gideri testleri yapılarak teslim edilir.",
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 6,
+  "fields": {
+    "title": "Çatı Tamiratı & İzolasyon",
+    "slug": "cati-tamirati-izolasyon",
+    "icon": "fa-helmet-safety",
+    "short_description": "Kiremit aktarma, membran su izolasyonu, çelik/ahşap çatı iskeleti yapımı ve oluk değişimi.",
+    "description": "Akan ve yıpranan çatılarınız için kesin ve kalıcı su-ısı yalıtım çözümleri. Kiremit altı membran kaplama, çinko dere ve iniş boruları montajı, gizli dere tamiri ve teras çatı yalıtımı.",
+    "image": "",
+    "image_url": "https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1000&q=80",
+    "order": 6,
+    "is_active": false
+  }
+},
+{
+  "model": "core.service",
+  "pk": 7,
+  "fields": {
+    "title": "Anahtar Teslim İnşaat",
+    "slug": "anahtar-teslim-insaat",
+    "icon": "fa-house-chimney",
+    "short_description": "Müstakil villa, bina ve konut projelerinin kaba inşaatından anahtar teslimine kadar eksiksiz yapımı.",
+    "description": "Mavi Yapı güvencesiyle temellerden çatıya, projelendirmeden anahtar teslimine kadar tek elden komple inşaat çözümleri.",
+    "image": "",
+    "image_url": "/static/images/projects/is_7.jpg",
+    "order": 1,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 8,
+  "fields": {
+    "title": "Alçı & Alçıpan İşleri",
+    "slug": "alci-alcipan",
+    "icon": "fa-trowel",
+    "short_description": "Geometrik asma tavan sistemleri, gizli LED ışık bandı, saten alçı ve pürüzsüz yüzey uygulamaları.",
+    "description": "Milimetrik lazer terazisiyle yapılan modern tavan tasarımları, alçıpan bölme duvarlar ve birinci sınıf pürüzsüz saten alçı işçiliği.",
+    "image": "",
+    "image_url": "/static/images/projects/is_12.jpg",
+    "order": 2,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 9,
+  "fields": {
+    "title": "Boya & Dekorasyon",
+    "slug": "boya-dekorasyon",
+    "icon": "fa-paint-roller",
+    "short_description": "İç mekan silikonlu, ipeksi mat ve dekoratif İtalyan efekt boya uygulamaları.",
+    "description": "Evinizin eşyalarını koruma brandalarıyla sararak tozsuz ve tertemiz boya badana işçiliği sunuyoruz.",
+    "image": "",
+    "image_url": "/static/images/projects/is_3.jpg",
+    "order": 3,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 10,
+  "fields": {
+    "title": "Dış Cephe Mantolama",
+    "slug": "dis-cephe-mantolama",
+    "icon": "fa-building",
+    "short_description": "Isı ve su yalıtımı sağlayan TSE belgeli mantolama, dekoratif taş kaplama ve söve uygulamaları.",
+    "description": "Binanızın yakıt tüketimini düşüren ve dış cephesine prestijli bir mimari görünüm kazandıran cephe giydirme çözümleri.",
+    "image": "",
+    "image_url": "/static/images/projects/is_6.jpg",
+    "order": 4,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 11,
+  "fields": {
+    "title": "Fayans & Seramik Döşeme",
+    "slug": "fayans-seramik",
+    "icon": "fa-table-cells-large",
+    "short_description": "Lazer terazili ve klips takozlu sistemle banyo, mutfak ve salonlar için 60x120 porselen seramik döşeme.",
+    "description": "Sıfır hata derz çizgileri, lazer terazili eğim kontrolü ve büyük ebat granit döşeme ustalığı.",
+    "image": "",
+    "image_url": "/static/images/projects/is_10.jpg",
+    "order": 5,
+    "is_active": true
+  }
+},
+{
+  "model": "core.service",
+  "pk": 12,
+  "fields": {
+    "title": "Duvar & Taş İşçiliği",
+    "slug": "duvar-tas-isciligi",
+    "icon": "fa-cubes",
+    "short_description": "Tuğla örme, Ytong gazbeton duvar, bahçe istinat duvarı ve dekoratif doğal taş kaplama.",
+    "description": "Sağlam temel harcı, şakül ve terazi gönyesinde tuğla ve gazbeton duvar örme işçiliği.",
+    "image": "",
+    "image_url": "/static/images/projects/is_4.jpg",
+    "order": 6,
+    "is_active": true
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 1,
+  "fields": {
+    "name": "Duvar İşçiliği",
+    "slug": "duvar-isciligi"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 2,
+  "fields": {
+    "name": "Komple Tadilat",
+    "slug": "komple-tadilat"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 3,
+  "fields": {
+    "name": "İç Tasarım & Boya",
+    "slug": "ic-tasarim-boya"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 4,
+  "fields": {
+    "name": "Dış Cephe & Yalıtım",
+    "slug": "dis-cephe-yalitim"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 5,
+  "fields": {
+    "name": "Anahtar Teslim İnşaat",
+    "slug": "anahtar-teslim-insaat"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 6,
+  "fields": {
+    "name": "Alçı & Alçıpan",
+    "slug": "alci-alcipan"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 7,
+  "fields": {
+    "name": "Boya & Dekorasyon",
+    "slug": "boya-dekorasyon"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 8,
+  "fields": {
+    "name": "Dış Cephe & Mantolama",
+    "slug": "dis-cephe-mantolama"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 9,
+  "fields": {
+    "name": "Fayans & Seramik",
+    "slug": "fayans-seramik"
+  }
+},
+{
+  "model": "core.projectcategory",
+  "pk": 10,
+  "fields": {
+    "name": "Duvar & Taş İşçiliği",
+    "slug": "duvar-tas-isciligi"
+  }
+},
+{
+  "model": "core.project",
+  "pk": 7,
+  "fields": {
+    "title": "Müstakil Villa Doğal Taş Kaplama & Dış Cephe",
+    "category": 8,
+    "location": "Kartepe / Kocaeli",
+    "description": "Villa giriş ve zemin katına siyah doğal kayrak taş kaplama, üst kata dekoratif cephe sıvası ve bahçe çevre istinat duvarı tamamlanmıştır.",
+    "image": "",
+    "image_url": "/static/images/projects/is_6.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 1
+  }
+},
+{
+  "model": "core.project",
+  "pk": 8,
+  "fields": {
+    "title": "Modern Çok Katlı Konut Dış Cephe Giydirme & Mantolama",
+    "category": 8,
+    "location": "İzmit / Kocaeli",
+    "description": "Ahşap desenli kompozit cephe panelleri, siyah pencere söveleri ve ısı yalıtımı mantolama çalışması.",
+    "image": "",
+    "image_url": "/static/images/projects/is_7.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 2
+  }
+},
+{
+  "model": "core.project",
+  "pk": 9,
+  "fields": {
+    "title": "Lüks Salon Asma Tavan & Şömine Taş Kaplama",
+    "category": 6,
+    "location": "Başiskele / Kocaeli",
+    "description": "Salonda gizli LED ışık kanallı asma tavan, şömine çevresi dekoratif doğal taş kaplama ve pürüzsüz saten alçı boya çalışması.",
+    "image": "",
+    "image_url": "/static/images/projects/is_3.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 3
+  }
+},
+{
+  "model": "core.project",
+  "pk": 10,
+  "fields": {
+    "title": "Geniş Salon Lazer Terazili 60x120 Seramik Döşeme",
+    "category": 9,
+    "location": "Gebze / Kocaeli",
+    "description": "Klipsli takoz sistemi ve lazer terazisiyle sıfır hata derz boşluklu büyük ebat porselen seramik uygulaması.",
+    "image": "",
+    "image_url": "/static/images/projects/is_10.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 4
+  }
+},
+{
+  "model": "core.project",
+  "pk": 11,
+  "fields": {
+    "title": "Müstakil Villa Kaba İnşaat & Ytong Duvar Örme",
+    "category": 10,
+    "location": "Gölcük / Kocaeli",
+    "description": "2 katlı villanın Ytong gazbeton bloklarla terazi ve şakülünde duvar örme, temel su izolasyonu ve kaba inşaat işleri.",
+    "image": "",
+    "image_url": "/static/images/projects/is_5.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 5
+  }
+},
+{
+  "model": "core.project",
+  "pk": 12,
+  "fields": {
+    "title": "Özel Geometrik Alçıpan Asma Tavan & Işık Bandı",
+    "category": 6,
+    "location": "Körfez / Kocaeli",
+    "description": "Mekana özel dairesel ve geometrik formda alçıpan tavan imalatı, spot ve gizli ışık yuvaları açımı.",
+    "image": "",
+    "image_url": "/static/images/projects/is_12.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 6
+  }
+},
+{
+  "model": "core.project",
+  "pk": 13,
+  "fields": {
+    "title": "4 Katlı Bina İskele Kurulumu & Tuğla Duvar",
+    "category": 10,
+    "location": "Darıca / Kocaeli",
+    "description": "Dış ve iç bölme duvarlarının projeye uygun tuğla ile örülmesi ve emniyetli iskele çalışması.",
+    "image": "",
+    "image_url": "/static/images/projects/is_4.jpg",
+    "before_image_url": null,
+    "completion_year": "2025",
+    "is_featured": true,
+    "order": 7
+  }
+},
+{
+  "model": "core.project",
+  "pk": 14,
+  "fields": {
+    "title": "Villa Dış Cephe İskele Üzeri Sıva & Mantolama",
+    "category": 8,
+    "location": "Derince / Kocaeli",
+    "description": "İskele kurulumu, fileli sıva ve silikonlu suya dayanıklı dış cephe kaplama işçiliği.",
+    "image": "",
+    "image_url": "/static/images/projects/is_1.jpg",
+    "before_image_url": null,
+    "completion_year": "2025",
+    "is_featured": true,
+    "order": 8
+  }
+},
+{
+  "model": "core.project",
+  "pk": 15,
+  "fields": {
+    "title": "Bahçeli Müstakil Ev Teras & Dış Cephe Yenileme",
+    "category": 5,
+    "location": "Karamürsel / Kocaeli",
+    "description": "Teras sundurma çatısı, basamaklar ve dış cephe silikonlu boya yenileme çalışması.",
+    "image": "",
+    "image_url": "/static/images/projects/is_9.jpg",
+    "before_image_url": null,
+    "completion_year": "2026",
+    "is_featured": true,
+    "order": 9
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 1,
+  "fields": {
+    "client_name": "Mustafa Çelik",
+    "project_type": "3+1 Daire Komple Tadilat",
+    "location": "Kadıköy",
+    "rating": 5,
+    "comment": "Usta ve ekibi gerçekten işinin ehli. Dairemizi baştan aşağı yenilediler, kırımından boyasına kadar her gün temizlik yapıp çıktılar. Söz verdikleri tarihten 3 gün önce teslim ettiler. Kesinlikle tavsiye ederim.",
+    "is_active": true
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 2,
+  "fields": {
+    "client_name": "Serdar Acar",
+    "project_type": "Bahçe Taş Duvar & Çevre Düzenleme",
+    "location": "Beykoz",
+    "rating": 5,
+    "comment": "Villamızın bahçe istinat duvarı için anlaştık. Taş işçiliği muazzam oldu, terazi ve gönyede en ufak bir hata yok. Ne dedilerse harfiyen yaptılar, elinize sağlık ustam.",
+    "is_active": true
+  }
+},
+{
+  "model": "core.testimonial",
+  "pk": 3,
+  "fields": {
+    "client_name": "Emel Yıldırım",
+    "project_type": "Salon Alçıpan & Boya Badana",
+    "location": "Beşiktaş",
+    "rating": 5,
+    "comment": "Tavandaki gizli LED ışık bandı ve salon duvarındaki çıtalama işçiliği adeta sanat eseri gibi oldu. Evi hiç kirletmeden, eşyaları çok iyi muhafaza ederek çalıştılar. Çok teşekkürler!",
+    "is_active": true
+  }
+},
+{
+  "model": "core.quoterequest",
+  "pk": 1,
+  "fields": {
+    "name": "Çağrı Şan",
+    "phone": "5510983402",
+    "email": null,
+    "district": "izmit",
+    "service_type": "duvar",
+    "message": "ffdvd",
+    "created_at": "2026-11-15T14:09:56.977Z",
+    "is_contacted": false
+  }
+},
+{
+  "model": "core.quoterequest",
+  "pk": 2,
+  "fields": {
+    "name": "Çağrı Şan",
+    "phone": "5510983402",
+    "email": "123456789.ara48@gmail.com",
+    "district": "izmit",
+    "service_type": "duvar",
+    "message": "dgfds",
+    "created_at": "2026-11-15T14:10:20.095Z",
+    "is_contacted": false
+  }
+},
+{
+  "model": "core.quoterequest",
+  "pk": 3,
+  "fields": {
+    "name": "Çağrı Şan",
+    "phone": "5510983402",
+    "email": "123456789.ara48@gmail.com",
+    "district": "izmit",
+    "service_type": "duvar",
+    "message": "asdfgdbhfngf",
+    "created_at": "2026-11-15T14:11:03.744Z",
+    "is_contacted": false
+  }
+},
+{
+  "model": "core.quoterequest",
+  "pk": 4,
+  "fields": {
+    "name": "Çağrı Şan",
+    "phone": "5510983402",
+    "email": null,
+    "district": "izmit",
+    "service_type": "duvar",
+    "message": "frgffdd",
+    "created_at": "2026-11-15T14:11:51.376Z",
+    "is_contacted": false
+  }
+},
+{
+  "model": "core.quoterequest",
+  "pk": 5,
+  "fields": {
+    "name": "Çağrı Şan",
+    "phone": "5510983402",
+    "email": null,
+    "district": "izmit",
+    "service_type": "komple_tadilat",
+    "message": "bfvsdgfb",
+    "created_at": "2026-11-19T16:57:36.816Z",
+    "is_contacted": false
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$9987TXrv956cw7E9A6T8cE$OCcvE9zYC3z1yijjT9rJ/VjkCScMsxwTCC9daA/4zgQ=",
+    "last_login": "2026-11-15T14:08:52.231Z",
+    "is_superuser": true,
+    "username": "AzizAslantosun",
+    "first_name": "Aziz",
+    "last_name": "Aslantosun",
+    "email": "admin@example.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-15T13:55:17.461Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]

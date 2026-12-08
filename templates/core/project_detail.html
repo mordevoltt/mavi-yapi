@@ -35,7 +35,7 @@
             <div class="lg:col-span-8 space-y-6">
                 <!-- Ana Görsel -->
                 <div class="rounded-3xl overflow-hidden shadow-sm border border-slate-200 bg-white">
-                    <img src="{{ project.image_url }}" alt="{{ project.title }}" class="w-full h-80 sm:h-[450px] object-cover">
+                    <img src="{{ project.display_image }}" alt="{{ project.title }}" class="w-full h-80 sm:h-[450px] object-cover">
                 </div>
 
                 <!-- Detaylı Açıklama -->
@@ -76,7 +76,7 @@
                     <div class="space-y-3.5">
                         {% for rel in related_projects %}
                         <a href="{% url 'core:project_detail' rel.id %}" class="flex items-center space-x-3 group">
-                            <img src="{{ rel.image_url }}" alt="{{ rel.title }}" class="w-14 h-14 rounded-xl object-cover flex-shrink-0 border border-slate-200">
+                            <img src="{{ rel.display_image }}" alt="{{ rel.title }}" class="w-14 h-14 rounded-xl object-cover flex-shrink-0 border border-slate-200">
                             <div>
                                 <h4 class="text-xs sm:text-sm font-bold text-slate-900 group-hover:text-mavi-600 transition leading-snug">{{ rel.title }}</h4>
                                 <span class="text-xs text-slate-500">{{ rel.location }}</span>

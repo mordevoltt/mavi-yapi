@@ -63,11 +63,19 @@ class Service(models.Model):
     )
     short_description = models.CharField(max_length=250, verbose_name="Kısa Özet")
     description = models.TextField(verbose_name="Detaylı Açıklama")
+    image = models.ImageField(
+        upload_to='services/',
+        max_length=500,
+        blank=True,
+        null=True,
+        verbose_name="Hizmet Fotoğrafı Yükle (Dosya Seç)",
+        help_text="Bilgisayardan veya telefondan doğrudan fotoğraf yükleyin"
+    )
     image_url = models.CharField(
         max_length=500, 
         blank=True, 
-        verbose_name="Görsel URL / Yol", 
-        help_text="Web veya statik görsel linki"
+        verbose_name="Görsel URL / Yol (İsteğe bağlı)", 
+        help_text="Fotoğraf yüklemediyseniz web veya statik görsel linki"
     )
     order = models.PositiveIntegerField(default=0, verbose_name="Sıralama")
     is_active = models.BooleanField(default=True, verbose_name="Yayında mı?")
@@ -76,6 +84,12 @@ class Service(models.Model):
         verbose_name = "Hizmet"
         verbose_name_plural = "Hizmetlerimiz"
         ordering = ['order', 'id']
+
+    @property
+    def display_image(self):
+        if self.image:
+            return self.image.url
+        return self.image_url
 
     def save(self, *args, **kwargs):
         if not self.slug:
@@ -108,7 +122,15 @@ class Project(models.Model):
     category = models.ForeignKey(ProjectCategory, on_delete=models.CASCADE, related_name="projects", verbose_name="Kategori")
     location = models.CharField(max_length=150, verbose_name="Konum / İlçe", default="İstanbul")
     description = models.TextField(verbose_name="Yapılan İşlemler & Detay")
-    image_url = models.CharField(max_length=500, verbose_name="Ana Proje Görseli URL'si")
+    image = models.ImageField(
+        upload_to='projects/',
+        max_length=500,
+        blank=True,
+        null=True,
+        verbose_name="Proje Fotoğrafı Yükle (Dosya Seç)",
+        help_text="Bilgisayardan veya telefondan doğrudan fotoğraf yükleyin"
+    )
+    image_url = models.CharField(max_length=500, blank=True, verbose_name="Ana Proje Görseli URL'si (İsteğe bağlı)")
     before_image_url = models.CharField(max_length=500, blank=True, null=True, verbose_name="Tadilat Öncesi Görseli (İsteğe bağlı)")
     completion_year = models.CharField(max_length=10, default="2026", verbose_name="Teslim Yılı")
     is_featured = models.BooleanField(default=True, verbose_name="Ana Sayfada Öne Çıkar")
@@ -118,6 +140,12 @@ class Project(models.Model):
         verbose_name = "Proje"
         verbose_name_plural = "Projelerimiz (Portfolyo)"
         ordering = ['order', '-id']
+
+    @property
+    def display_image(self):
+        if self.image:
+            return self.image.url
+        return self.image_url
 
     def __str__(self):
         return f"{self.title} ({self.category.name})"
